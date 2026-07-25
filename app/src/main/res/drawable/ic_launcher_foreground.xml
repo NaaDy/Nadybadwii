@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Factory Shield & Gold Herring Silhouette -->
+    <path
+        android:pathData="M54,22 C38,22 30,30 30,48 C30,70 54,86 54,86 C54,86 78,70 78,48 C78,30 70,22 54,22 Z"
+        android:fillColor="#FFB300"/>
+    <path
+        android:pathData="M54,28 C42,28 36,34 36,48 C36,64 54,78 54,78 C54,78 72,64 72,48 C72,34 66,28 54,28 Z"
+        android:fillColor="#0A192F"/>
+    <!-- Golden Herring Fish icon in center -->
+    <path
+        android:pathData="M38,48 C44,40 60,40 66,48 C60,56 44,56 38,48 Z M66,48 L72,42 L70,48 L72,54 Z"
+        android:fillColor="#FFB300"/>
+    <!-- Factory Crown / Star -->
+    <path
+        android:pathData="M54,34 L56.5,39 L62,39.5 L58,43 L59,48.5 L54,45.5 L49,48.5 L50,43 L46,39.5 L51.5,39 Z"
+        android:fillColor="#FFD54F"/>
+</vector>

@@ -1,0 +1,6 @@
+{
+  "name": "رنجاوي - إدارة مصنع رنجة",
+  "description": "تطبيق شامل لإدارة مصنع رنجة بايم رنجاوي - المحاسبة والمخزون والعمال والمندوبين والفواتير والتقارير المالية والتحصيل الإلكتروني.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
